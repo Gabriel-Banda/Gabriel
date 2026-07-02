@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="description" content="Get in touch with Gabriel Banda." />
+<title>Contact — Gabriel Banda</title>
+<link rel="stylesheet" href="/src/style.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+<nav class="transport">
+  <div class="container transport-inner">
+    <a href="/index.html" class="brand">GABRIEL<span>_BANDA</span></a>
+    <button class="menu-btn" id="menuToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <div class="nav-links" id="navLinks">
+      <a href="/index.html" class="nav-link" data-ch="01">home</a>
+      <a href="about.html" class="nav-link" data-ch="02">about</a>
+      <a href="projects.html" class="nav-link" data-ch="03">projects</a>
+      <a href="github.html" class="nav-link" data-ch="04">github</a>
+      <a href="contact.html" class="nav-link" data-ch="05">contact</a>
+    </div>
+    <div class="transport-status"><span class="rec-dot green"></span><span class="mono" data-clock>--:--:--</span> CAT</div>
+  </div>
+</nav>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-eyebrow"><span class="rec-dot"></span> CH.05 — open channel</div>
+      <h1 class="page-title">Spark a conversation.</h1>
+      <p class="page-lede">Got a wild idea? Need a collaborator? Or just want to talk tech — I'm always one message away.</p>
+    </div>
+  </section>
+
+  <section id="contact-main">
+    <div class="container contact-grid">
+      <div class="reveal">
+        <h2 class="section-title" style="font-size:1.6rem;">Let's build something <span style="color:var(--signal);">legendary</span></h2>
+        <p style="color:var(--text-dim); margin-bottom:1rem;">Whether it's a full build, a collaboration, or just trading notes on audio-reactive UI — reach out.</p>
+        <div class="social-row">
+          <a href="https://github.com/Gabriel-Banda" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.instagram.com/void_gabriel" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://web.facebook.com/@Gabrielbanda08" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://bsky.app/profile/gabrielbanda.bsky.social" target="_blank" rel="noopener" aria-label="Bluesky"><i class="fas fa-cloud"></i></a>
+          <a href="https://x.com/Gabrielbandax" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+        </div>
+        <div class="badge-live"><i class="fas fa-envelope" style="color:var(--signal);"></i> gabrielbanda08@icloud.com</div>
+      </div>
+
+      <form class="contact-form panel reveal" id="realContactForm" action="https://formspree.io/f/xzdkzpgz" method="POST">
+        <input type="text" name="name" placeholder="your name" required>
+        <input type="email" name="email" placeholder="email address" required>
+        <textarea name="message" rows="5" placeholder="what shall we create?" required></textarea>
+        <button type="submit"><i class="fas fa-paper-plane"></i> Send message</button>
+        <p id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div>
+      <div class="brand" style="margin-bottom:.6rem;">GABRIEL<span>_BANDA</span></div>
+      <p>© 2026 Gabriel Banda — coded with infinite loops.</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/Gabriel-Banda" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+      <a href="https://www.instagram.com/void_gabriel" target="_blank" rel="noopener"><i class="fab fa-instagram"></i> Instagram</a>
+      <a href="https://bsky.app/profile/gabrielbanda.bsky.social" target="_blank" rel="noopener"><i class="fas fa-cloud"></i> Bluesky</a>
+      <a href="https://x.com/Gabrielbandax" target="_blank" rel="noopener"><i class="fab fa-x-twitter"></i> X</a>
+      <a href="mailto:gabrielbanda08@icloud.com"><i class="fas fa-envelope"></i> Email</a>
+    </div>
+  </div>
+</footer>
+
+<script src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="description" content="Gabriel Banda's live GitHub activity, stats and repositories." />
+<title>GitHub — Gabriel Banda</title>
+<link rel="stylesheet" href="/src/style.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+<nav class="transport">
+  <div class="container transport-inner">
+    <a href="/index.html" class="brand">GABRIEL<span>_BANDA</span></a>
+    <button class="menu-btn" id="menuToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <div class="nav-links" id="navLinks">
+      <a href="/index.html" class="nav-link" data-ch="01">home</a>
+      <a href="about.html" class="nav-link" data-ch="02">about</a>
+      <a href="projects.html" class="nav-link" data-ch="03">projects</a>
+      <a href="github.html" class="nav-link" data-ch="04">github</a>
+      <a href="contact.html" class="nav-link" data-ch="05">contact</a>
+    </div>
+    <div class="transport-status"><span class="rec-dot green"></span><span class="mono" data-clock>--:--:--</span> CAT</div>
+  </div>
+</nav>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-eyebrow"><span class="rec-dot green"></span> CH.04 — github, live</div>
+      <h1 class="page-title">Nothing here is hand-typed.</h1>
+      <p class="page-lede">Every number and card on this page is fetched from the public GitHub REST API when you load it — profile, repositories, and recent activity, straight from <a href="https://github.com/Gabriel-Banda" target="_blank" rel="noopener" style="color:var(--text); border-bottom:1px solid var(--signal);">github.com/Gabriel-Banda</a>.</p>
+    </div>
+  </section>
+
+  <!-- Profile -->
+  <section id="profile">
+    <div class="container panel reveal profile-head" id="profileHead">
+      <div class="skeleton" style="width:120px; height:120px; border-radius:50%;"></div>
+      <div class="skeleton" style="flex:1; min-width:240px; height:120px;"></div>
+    </div>
+  </section>
+
+  <!-- Community badges (live third-party services keyed to the real username) -->
+  <section id="badges">
+    <div class="container">
+      <div class="ch-label">community stats</div>
+      <h2 class="section-title reveal">Contribution graph &amp; streaks</h2>
+      <p class="section-lede reveal">Generated live by github-readme-stats and streak-stats for @Gabriel-Banda — refresh this page and these update on their own.</p>
+      <div class="readme-cards reveal-stagger">
+        <img loading="lazy" src="https://github-readme-stats.vercel.app/api?username=Gabriel-Banda&show_icons=true&theme=dark&hide_border=true&bg_color=101318&title_color=4dffb8&icon_color=4dffb8&text_color=8b93a1" alt="Gabriel Banda's GitHub stats" />
+        <img loading="lazy" src="https://github-readme-streak-stats.herokuapp.com/?user=Gabriel-Banda&theme=dark&hide_border=true&background=101318&ring=4dffb8&fire=ffb454&currStreakLabel=4dffb8" alt="Gabriel Banda's GitHub streak stats" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Recent activity -->
+  <section id="activity">
+    <div class="container">
+      <div class="ch-label">recent activity</div>
+      <h2 class="section-title reveal">What's happening right now</h2>
+      <div class="panel reveal">
+        <ul class="activity-list" id="activityList">
+          <li>Loading recent public activity…</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Repos -->
+  <section id="repos">
+    <div class="container">
+      <div class="ch-label">repositories</div>
+      <h2 class="section-title reveal">Public repos</h2>
+      <div class="repo-grid" id="repoGrid">
+        <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div>
+      <div class="brand" style="margin-bottom:.6rem;">GABRIEL<span>_BANDA</span></div>
+      <p>© 2026 Gabriel Banda — coded with infinite loops.</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/Gabriel-Banda" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+      <a href="https://www.instagram.com/void_gabriel" target="_blank" rel="noopener"><i class="fab fa-instagram"></i> Instagram</a>
+      <a href="https://bsky.app/profile/gabrielbanda.bsky.social" target="_blank" rel="noopener"><i class="fas fa-cloud"></i> Bluesky</a>
+      <a href="https://x.com/Gabrielbandax" target="_blank" rel="noopener"><i class="fab fa-x-twitter"></i> X</a>
+      <a href="mailto:gabrielbanda08@icloud.com"><i class="fas fa-envelope"></i> Email</a>
+    </div>
+  </div>
+</footer>
+
+<script src="/src/main.js"></script>
+<script src="/src/github.js"></script>
+</body>
+</html>

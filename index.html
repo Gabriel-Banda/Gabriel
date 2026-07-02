@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="description" content="Gabriel Banda — self-taught web developer in Zambia building audio-visual and interactive web experiences." />
+<title>Gabriel Banda — full-stack developer &amp; creative coder</title>
+<link rel="stylesheet" href="src/style.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+<nav class="transport">
+  <div class="container transport-inner">
+    <a href="index.html" class="brand">GABRIEL<span>_BANDA</span></a>
+    <button class="menu-btn" id="menuToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link" data-ch="01">home</a>
+      <a href="pages/about.html" class="nav-link" data-ch="02">about</a>
+      <a href="pages/projects.html" class="nav-link" data-ch="03">projects</a>
+      <a href="pages/github.html" class="nav-link" data-ch="04">github</a>
+      <a href="pages/contact.html" class="nav-link" data-ch="05">contact</a>
+    </div>
+    <div class="transport-status"><span class="rec-dot green"></span><span class="mono" data-clock>--:--:--</span> CAT</div>
+  </div>
+</nav>
+
+<main>
+  <section class="hero">
+    <canvas class="waveform-canvas" data-mode="hero"></canvas>
+    <div class="container hero-inner">
+      <div class="hero-meta"><span class="rec-dot"></span> live signal — <span data-clock>--:--:--</span> CAT, Zambia</div>
+      <h1 class="track-title">Gabriel <span class="accent">Banda</span></h1>
+      <p class="track-sub mono" id="ticker"></p>
+      <p class="hero-desc">Self-taught web developer turning sound, motion and code into interactive experiences. Right now I'm building <a href="https://musiv.pages.dev" target="_blank" rel="noopener">Musiv</a>, an audio-visual player where the waveform <em>is</em> the interface.</p>
+      <div class="hero-actions">
+        <a href="pages/projects.html" class="btn-solid"><i class="fas fa-play"></i> Play the work</a>
+        <a href="pages/github.html" class="btn-line"><i class="fab fa-github"></i> Live GitHub feed</a>
+      </div>
+      <div class="hero-stats-strip mono" id="heroStats">
+        <div><b>—</b>public repos</div>
+        <div><b>—</b>stars earned</div>
+        <div><b>—</b>followers</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured work -->
+  <section id="featured">
+    <div class="container">
+      <div class="ch-label">CH.01 — featured signal</div>
+      <h2 class="section-title reveal">Musiv</h2>
+      <p class="section-lede reveal">"Let the music flow with the wave" — an immersive audio-visual site where sound literally drives motion on screen, built from scratch with vanilla JavaScript and the Web Audio API.</p>
+      <div class="panel reveal" style="padding:0; overflow:hidden;">
+        <canvas class="waveform-canvas mini-wave" data-mode="mini" style="height:120px;"></canvas>
+        <div style="padding:2rem;">
+          <div class="tech-row" style="margin-bottom:1rem;">
+            <span>JavaScript</span><span>Web Audio API</span><span>Canvas</span>
+          </div>
+          <div class="card-links">
+            <a href="https://musiv.pages.dev" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Live site</a>
+            <a href="https://github.com/Gabriel-Banda/Musiv" target="_blank" rel="noopener"><i class="fab fa-github"></i> Source</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About teaser -->
+  <section id="about-teaser">
+    <div class="container grid-2">
+      <div class="reveal">
+        <div class="ch-label">CH.02 — the wizard behind it</div>
+        <h2 class="section-title">Clean code, curious mind.</h2>
+        <p class="section-lede" style="margin-bottom:1.6rem;">100% self-taught, based in Zambia, and hooked on the intersection of clean code and expressive design. Currently deep in TypeScript and Next.js.</p>
+        <a href="pages/about.html" class="btn-line"><i class="fas fa-arrow-right"></i> Read the full story</a>
+      </div>
+      <div class="panel reveal">
+        <div class="ch-label">core arsenal</div>
+        <div class="tech-row" style="gap:.7rem;">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript (ES6+)</span><span>Git / GitHub</span>
+        </div>
+        <hr class="divider" style="margin:1.4rem 0;">
+        <div class="badge-live"><span class="rec-dot green"></span> currently mastering: TypeScript &amp; Next.js</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact teaser -->
+  <section id="contact-teaser">
+    <div class="container panel reveal" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1.5rem;">
+      <div>
+        <div class="ch-label">CH.05 — open channel</div>
+        <h2 class="section-title" style="margin-bottom:.5rem;">Got a wild idea? Let's build it.</h2>
+        <p style="color:var(--text-dim);">Always open to collaborations that push the web forward.</p>
+      </div>
+      <a href="pages/contact.html" class="btn-solid"><i class="fas fa-paper-plane"></i> Start a conversation</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div>
+      <div class="brand" style="margin-bottom:.6rem;">GABRIEL<span>_BANDA</span></div>
+      <p>© 2026 Gabriel Banda — coded with infinite loops.</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/Gabriel-Banda" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+      <a href="https://www.instagram.com/void_gabriel" target="_blank" rel="noopener"><i class="fab fa-instagram"></i> Instagram</a>
+      <a href="https://bsky.app/profile/gabrielbanda.bsky.social" target="_blank" rel="noopener"><i class="fas fa-cloud"></i> Bluesky</a>
+      <a href="https://x.com/Gabrielbandax" target="_blank" rel="noopener"><i class="fab fa-x-twitter"></i> X</a>
+      <a href="mailto:gabrielbanda08@icloud.com"><i class="fas fa-envelope"></i> Email</a>
+    </div>
+  </div>
+</footer>
+
+<script src="src/main.js"></script>
+<script src="src/github.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="description" content="Projects by Gabriel Banda, including live repositories pulled from GitHub." />
+<title>Projects — Gabriel Banda</title>
+<link rel="stylesheet" href="/src/style.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+<nav class="transport">
+  <div class="container transport-inner">
+    <a href="/index.html" class="brand">GABRIEL<span>_BANDA</span></a>
+    <button class="menu-btn" id="menuToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <div class="nav-links" id="navLinks">
+      <a href="/index.html" class="nav-link" data-ch="01">home</a>
+      <a href="about.html" class="nav-link" data-ch="02">about</a>
+      <a href="projects.html" class="nav-link" data-ch="03">projects</a>
+      <a href="github.html" class="nav-link" data-ch="04">github</a>
+      <a href="contact.html" class="nav-link" data-ch="05">contact</a>
+    </div>
+    <div class="transport-status"><span class="rec-dot green"></span><span class="mono" data-clock>--:--:--</span> CAT</div>
+  </div>
+</nav>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-eyebrow"><span class="rec-dot"></span> CH.03 — projects</div>
+      <h1 class="page-title">Live creations</h1>
+      <p class="page-lede">A couple of things I've shipped and shaped by hand, plus every public repository pulled straight from GitHub in real time below.</p>
+    </div>
+  </section>
+
+  <!-- Curated -->
+  <section id="curated">
+    <div class="container">
+      <div class="ch-label">hand-picked</div>
+      <div class="grid-2 reveal-stagger">
+
+        <article class="panel project-card">
+          <div class="badge-row">
+            <span class="project-badge"><i class="fas fa-headphones"></i> flagship</span>
+            <i class="fas fa-head-side-vr" style="color:var(--signal);"></i>
+          </div>
+          <h3>Musiv</h3>
+          <p>"Let the music flow with the wave" — an immersive audio-visual site where sound meets motion, built with pure JavaScript and the Web Audio API.</p>
+          <div class="tech-row"><span>JavaScript</span><span>Web Audio API</span><span>Canvas</span></div>
+          <div class="card-links">
+            <a href="https://musiv.pages.dev" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Live site</a>
+            <a href="https://github.com/Gabriel-Banda/Musiv" target="_blank" rel="noopener"><i class="fab fa-github"></i> Source</a>
+          </div>
+        </article>
+
+        <article class="panel project-card">
+          <div class="badge-row">
+            <span class="project-badge"><i class="fas fa-book-open"></i> study tool</span>
+            <i class="fas fa-brain" style="color:var(--signal);"></i>
+          </div>
+          <h3>BrainHub</h3>
+          <p>An all-in-one study hub for students — curated notes, past papers, and collaborative resources in one place.</p>
+          <div class="tech-row"><span>HTML/CSS</span><span>JavaScript</span><span>LocalStorage</span></div>
+          <div class="card-links">
+            <a href="https://brainhub.pages.dev" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Live site</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Live GitHub repos -->
+  <section id="live-repos">
+    <div class="container">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; margin-bottom:1rem;">
+        <div class="ch-label" style="margin-bottom:0;">every public repo</div>
+        <span class="badge-live"><span class="rec-dot green"></span> pulled live from the GitHub API</span>
+      </div>
+      <h2 class="section-title reveal">Straight from github.com/Gabriel-Banda</h2>
+      <p class="section-lede reveal">This grid isn't hand-written — it's fetched at page load, so it always matches what's actually on GitHub right now.</p>
+      <div class="repo-grid" id="repoGrid">
+        <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div>
+      <div class="brand" style="margin-bottom:.6rem;">GABRIEL<span>_BANDA</span></div>
+      <p>© 2026 Gabriel Banda — coded with infinite loops.</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/Gabriel-Banda" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+      <a href="https://www.instagram.com/void_gabriel" target="_blank" rel="noopener"><i class="fab fa-instagram"></i> Instagram</a>
+      <a href="https://bsky.app/profile/gabrielbanda.bsky.social" target="_blank" rel="noopener"><i class="fas fa-cloud"></i> Bluesky</a>
+      <a href="https://x.com/Gabrielbandax" target="_blank" rel="noopener"><i class="fab fa-x-twitter"></i> X</a>
+      <a href="mailto:gabrielbanda08@icloud.com"><i class="fas fa-envelope"></i> Email</a>
+    </div>
+  </div>
+</footer>
+
+<script src="/src/main.js"></script>
+<script src="/src/github.js"></script>
+</body>
+</html>
